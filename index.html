@@ -685,7 +685,7 @@ function frame(){
   ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
   if(camOn && video.readyState>=2){
     const r=coverRect(); ctx.save(); ctx.translate(W,0); ctx.scale(-1,1);
-    ctx.filter='grayscale(1) contrast(1.05)'; ctx.globalAlpha=.42;
+    ctx.filter='grayscale(1) contrast(1.05)'; ctx.globalAlpha=.2;
     ctx.drawImage(video, W-r.dx-r.dw, r.dy, r.dw, r.dh); ctx.restore();
     ctx.fillStyle='rgba(214,221,232,.28)'; ctx.fillRect(0,0,W,H);
   }
